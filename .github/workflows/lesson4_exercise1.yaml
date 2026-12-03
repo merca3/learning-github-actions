@@ -1,4 +1,4 @@
-name: "Lesson 4 - Exercise 1"
+name: Lesson 4 - Exercise 1 (Fetch API Data)
 
 on:
   workflow_dispatch:
